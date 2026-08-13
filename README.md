@@ -54,6 +54,20 @@ topic, written as the questions interviewers actually ask plus the answer you'd 
 | [algorithms/leetcode-patterns.md](algorithms/leetcode-patterns.md) | the 10 patterns that cover most rounds + complexity cheat sheet |
 | [algorithms/embedded-coding-problems.md](algorithms/embedded-coding-problems.md) | ring buffer, memcpy, CRC, debounce, FSM parser, fixed point, pool allocator |
 
+## Coding rules
+How to write code a senior approves — judgement rather than syntax, drawn from two real
+embedded C++ trees that deliberately disagree with each other. See
+[coding-rules/README.md](coding-rules/README.md).
+
+| File | Covers |
+|---|---|
+| [coding-rules/functions-and-classes.md](coding-rules/functions-and-classes.md) | when to extract a function, when something deserves a class, when an interface earns its keep, composition vs inheritance, backend selection without `#ifdef` |
+| [coding-rules/readable-code.md](coding-rules/readable-code.md) | naming, the comment policy, guard clauses, `const`/`explicit`/`override`, header hygiene, pre-PR checklist |
+| [coding-rules/errors-and-ownership.md](coding-rules/errors-and-ownership.md) | exceptions vs error values, `Expected<T>`, static factory vs two-phase init, RAII, ownership in signatures, never faking a guarantee |
+| [coding-rules/concurrency-and-resources.md](coding-rules/concurrency-and-resources.md) | fd-driven event loops, where locks go, `atomic` vs mutex vs `volatile`, queue depth and backpressure, fd ownership |
+| [coding-rules/testing-and-review.md](coding-rules/testing-and-review.md) | testing the part with no hardware in it, tests that cannot fail, watchdogs, sanitizers, what to look for in review |
+| [coding-rules/module-and-api-design.md](coding-rules/module-and-api-design.md) | dependency direction, board facts as data, public headers, DRY with real bug stories, deciding what *not* to build |
+
 ## Soft / design
 [behavioral-and-design.md](behavioral-and-design.md) — system design prompts, process
 questions, "hardest bug" structure, questions to ask them.
